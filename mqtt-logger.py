@@ -52,7 +52,6 @@ number_part = re.sub(r'[<>:"/\\|?*]', "_", number_part)
 word_part = re.sub(r'[<>:"/\\|?*]', "_", word_part)
 
 extra_parts = []
-
 if number_part:
     extra_parts.append(number_part)
 
